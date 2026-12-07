@@ -1,65 +1,45 @@
+<!-- Profile README · hashiiym -->
 <p align="center">
-  <img src="assets/profile/banner.svg" alt="Muhammed Hashim — ECE student, maker by choice" width="100%" />
+  <img src="assets/profile/banner.svg" width="100%" alt="Muhammed Hashim — Electronics & Communication Engineering · Embedded systems, IoT, AI and design" />
 </p>
-
 <p align="center">
-  <sub>EMBEDDED SYSTEMS &nbsp;·&nbsp; IoT &nbsp;·&nbsp; AI &nbsp;·&nbsp; DESIGN</sub>
-</p>
-
-<p align="center">
-  <a href="https://muhammedhashim.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://linkedin.com/in/hashim-ch36">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://medium.com/@hashimhakim369">Medium</a> &nbsp;·&nbsp;
+  <a href="https://muhammedhashim.vercel.app/">Portfolio</a> &nbsp; / &nbsp;
+  <a href="https://linkedin.com/in/hashim-ch36">LinkedIn</a> &nbsp; / &nbsp;
+  <a href="https://medium.com/@hashimhakim369">Medium</a> &nbsp; / &nbsp;
   <a href="mailto:hashimhakim369@gmail.com">Email</a>
 </p>
 
----
+## 01 · About
 
-## ✦ About me
+I'm an **Electronics & Communication Engineering student** exploring the intersection of hardware, software and AI. I build connected devices, experiment with embedded systems, and design thoughtful digital experiences.
 
-I'm an Electronics and Communication Engineering student interested in how hardware, software and AI come together to solve real problems.
-
-I enjoy building connected devices, experimenting with microcontrollers and creating thoughtful digital experiences. I'm always learning by making things.
-
-## ✦ Toolkit
+## 02 · Toolkit
 
 **Embedded systems & programming**
 
-<img src="assets/profile/embedded.svg" alt="ESP32, Arduino, C, C++, Python" width="360" />
-
-<sub>ESP32 · Arduino · C · C++ · Python</sub>
+<p>
+  <img src="https://cdn.simpleicons.org/espressif/E7352C" height="39" width="39" alt="Espressif / ESP32" title="ESP32" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=arduino,c,cpp,py&amp;theme=dark" height="42" alt="Arduino, C, C++, Python" />
+</p>
 
 **Web & developer tools**
 
-<img src="assets/profile/web.svg" alt="JavaScript, React, Supabase, Figma, Git" width="360" />
-
-<sub>JavaScript · React · Supabase · Figma · Git</sub>
-
-## ✦ Featured projects
-
-<p align="center">
-  <a href="https://github.com/hashiiym/TetraGuard-V1.1"><img src="assets/profile/terraguard.svg" width="48%" alt="TerraGuard — ESP32 slope monitoring prototype" /></a>
-  <a href="https://github.com/hashiiym/retrocal"><img src="assets/profile/retrocal.svg" width="48%" alt="RetroCal — retro-inspired AI productivity workspace" /></a>
+<p>
+  <img src="https://skillicons.dev/icons?i=js,react,supabase,figma,git&amp;theme=dark" height="42" alt="JavaScript, React, Supabase, Figma, Git" />
 </p>
 
-<details>
-  <summary><b>TerraGuard</b> — project details</summary>
+## 03 · Featured work
 
-  An educational slope-monitoring prototype exploring soil moisture, tilt sensing and local warning logic. Future development focuses on off-grid LoRa telemetry and geospatial monitoring.
+<p align="center">
+  <a href="https://github.com/hashiiym/TetraGuard-V1.1"><img src="assets/profile/terraguard.svg" width="48%" alt="TerraGuard — ESP32-based slope-monitoring prototype with soil moisture and tilt sensing. Explore repository." /></a>&nbsp;
+  <a href="https://github.com/hashiiym/retrocal"><img src="assets/profile/retrocal.svg" width="48%" alt="RetroCal — retro-inspired AI productivity workspace with calendar and Pomodoro tools. Explore repository." /></a>
+</p>
 
-  [Explore repository](https://github.com/hashiiym/TetraGuard-V1.1)
-</details>
+**[TerraGuard](https://github.com/hashiiym/TetraGuard-V1.1)** — An educational slope-monitoring prototype; exploring sensor fusion and local warning logic.  
+**[RetroCal](https://github.com/hashiiym/retrocal)** — A retro-inspired productivity workspace for tasks, focus sessions and academic planning.
 
-<details>
-  <summary><b>RetroCal</b> — project details</summary>
-
-  A retro-inspired task manager with a calendar, Pomodoro timer, academic tracker and AI task management terminal.
-
-  [Explore repository](https://github.com/hashiiym/retrocal)
-</details>
-
-**More builds:** [RFID Attendance System](https://github.com/hashiiym/attendancesystem) · [ESP32 workshop projects](https://github.com/hashiiym/esp32basicprojects)
+<sub>MORE BUILDS &nbsp; / &nbsp; <a href="https://github.com/hashiiym/attendancesystem">RFID Attendance</a> &nbsp; · &nbsp; <a href="https://github.com/hashiiym/esp32basicprojects">ESP32 Workshop</a></sub>
 
 ---
 
-<sub>Made with curiosity. Always building.</sub>
+<p align="center"><sub>BUILD &nbsp; / &nbsp; LEARN &nbsp; / &nbsp; ITERATE</sub></p>
