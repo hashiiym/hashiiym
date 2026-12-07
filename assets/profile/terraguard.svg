@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="168" viewBox="0 0 480 168" role="img" aria-label="TerraGuard — embedded slope monitoring prototype">
+  <defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#191625"/><stop offset="1" stop-color="#100f19"/></linearGradient><clipPath id="c"><rect x="1" y="1" width="478" height="166" rx="13"/></clipPath></defs>
+  <g clip-path="url(#c)"><rect width="480" height="168" fill="url(#b)"/>
+  <path d="M315 168V93l36-29 32 18 38-38 59 49v75Z" fill="#2b203d"/><path d="M302 168l44-45 35 12 36-26 63 35v24Z" fill="#3c2c54"/>
+  <g fill="none" stroke="#c8a8f4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M391 118l-9-43"/><rect x="368" y="65" width="25" height="17" rx="3" transform="rotate(-12 380 73)" fill="#1e182b"/><path d="M400 65q14 1 19 12m-15-22q19 2 27 20m-23-31q25 4 34 29"/><path d="M362 125h63" opacity=".6"/></g>
+  <g font-family="ui-monospace,Consolas,'Liberation Mono',monospace"><text x="21" y="28" font-size="11" letter-spacing="1.4" fill="#bc9ae8">01 / EMBEDDED SYSTEMS</text><text x="20" y="67" font-size="29" font-weight="700" fill="#f5efff">TerraGuard</text><text x="22" y="91" font-size="13" fill="#bfb5cf">Slope monitoring prototype</text><text x="22" y="120" font-size="11" fill="#c5a9e6">ESP32 · IoT · Sensors</text><text x="22" y="148" font-size="10" letter-spacing=".9" fill="#e1c7ff">VIEW REPOSITORY</text></g><path d="M153 144h10m-4-4 4 4-4 4" fill="none" stroke="#e1c7ff" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <rect x="1" y="1" width="478" height="166" rx="13" fill="none" stroke="#665180" stroke-width="1.5"/>
+</svg>

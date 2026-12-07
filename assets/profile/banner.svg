@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-labelledby="title desc">
+  <title id="title">Muhammed Hashim</title><desc id="desc">Retro terminal-inspired profile header, with a lavender circuit moon over a dark mountain skyline.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#171324"/><stop offset="1" stop-color="#0c0c17"/></linearGradient>
+    <linearGradient id="moon" x2="0" y2="1"><stop stop-color="#dac1ff"/><stop offset="1" stop-color="#a780db"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#a78bfa" stroke-opacity=".045"/></pattern>
+    <clipPath id="clip"><rect x="1" y="1" width="998" height="238" rx="17"/></clipPath>
+  </defs>
+  <style>
+    .mono{font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace}
+    .cursor{animation:blink 2s steps(1,end) infinite}
+    .star{animation:twinkle 4s ease-in-out infinite alternate}
+    @keyframes blink{0%,55%,100%{opacity:1}56%,90%{opacity:.2}}
+    @keyframes twinkle{from{opacity:.35}to{opacity:1}}
+    @media(prefers-reduced-motion:reduce){.cursor,.star{animation:none}}
+  </style>
+  <g clip-path="url(#clip)">
+    <rect width="1000" height="240" fill="url(#bg)"/><rect width="1000" height="240" fill="url(#grid)"/>
+    <path d="M0 38H1000" stroke="#40334f"/><circle cx="23" cy="19" r="4" fill="#bc98ed"/><circle cx="36" cy="19" r="4" fill="#775d9d"/><circle cx="49" cy="19" r="4" fill="#453955"/>
+    <text x="65" y="23" class="mono" font-size="11" letter-spacing="1.5" fill="#b9a6d2">HASHIIYM / PROFILE</text>
+    <text x="974" y="23" text-anchor="end" class="mono" font-size="11" letter-spacing="1.2" fill="#baa5da">SYSTEM / 01</text>
+    <g opacity=".65" fill="#b49bdc"><circle cx="710" cy="64" r="1.5"/><circle cx="928" cy="58" r="1.5"/><circle cx="968" cy="111" r="1"/><circle cx="689" cy="119" r="1"/><circle cx="752" cy="101" r="1.5"/><circle cx="899" cy="120" r="1"/></g>
+    <g class="star" fill="#e1caff"><path d="M733 62v12m-6-6h12" stroke="#e1caff" stroke-width="1.4"/><path d="M943 91v10m-5-5h10" stroke="#e1caff" stroke-width="1.2"/></g>
+    <circle cx="850" cy="111" r="57" fill="#a780db" opacity=".08"/><circle cx="850" cy="111" r="47" fill="#a780db" opacity=".13"/><circle cx="850" cy="111" r="37" fill="url(#moon)"/>
+    <g fill="none" stroke="#7456a6" stroke-width="2" opacity=".66"><path d="M823 102h19v-12h16m-33 26h14v13h19m-7-21h18v12h9"/><circle cx="858" cy="90" r="3"/><circle cx="858" cy="129" r="3"/><circle cx="851" cy="108" r="3"/></g>
+    <path d="M620 223l75-42 41 18 70-43 63 35 49-32 82 34v47H620Z" fill="#251b39"/><path d="M584 240l88-38 48 12 61-35 59 30 55-15 54 17 51-20v49Z" fill="#392750"/><path d="M640 240l69-21 72 5 65-10 82 14 72-13v25Z" fill="#191526"/>
+    <path d="M39 63V190" stroke="#bd9bea" stroke-width="2"/>
+    <text x="58" y="77" class="mono" font-size="13" letter-spacing="1.1" fill="#bf9cef">&gt; hello_world();</text><rect class="cursor" x="197" y="65" width="7" height="13" fill="#bf9cef" rx="1"/>
+    <text x="56" y="125" class="mono" font-size="39" font-weight="700" letter-spacing="-.8" fill="#f5efff">MUHAMMED HASHIM</text>
+    <text x="59" y="151" class="mono" font-size="14" letter-spacing="1.4" fill="#d0b7f1">ELECTRONICS &amp; COMMUNICATION ENGINEERING</text>
+    <text x="59" y="183" class="mono" font-size="16" fill="#c4bacf">Embedded systems · IoT · AI · Design</text>
+    <path d="M0 213H590" stroke="#483957" opacity=".7"/>
+    <text x="39" y="229" class="mono" font-size="10" letter-spacing="2" fill="#9f8ab7">BUILD / LEARN / ITERATE</text>
+  </g>
+  <rect x="1" y="1" width="998" height="238" rx="17" fill="none" stroke="#6c558b" stroke-width="1.5"/>
+</svg>
